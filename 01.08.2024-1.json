@@ -1,0 +1,25 @@
+{
+    "name": "Ryan Campos",
+    "age": 103,
+    "address": {
+        "street": "Stone Walks",
+        "city": "Jonesbury",
+        "state": "New Hampshire",
+        "zip": "15178"
+    },
+    "contact": {
+        "phone": "843-678-5893x238",
+        "servicePhone": "800027190"
+    },
+    "birthday": "1922-19-01",
+    "ip": "153.153.140.176",
+    "foo": "bar",
+    "profile": {
+        "about": "Billion standard floor page magazine ability season. Clear of tree support.\nTrial whatever safe successful affect management. Try official worker age.",
+        "bio": "Task must high government Democrat once know. Compare good huge let director score."
+    },
+    "currency": [
+        "MNT",
+        "Mongolian tugrik"
+    ]
+}
