@@ -1,0 +1,25 @@
+{
+    "name": "Melvin Brown",
+    "age": 46,
+    "address": {
+        "street": "Gonzalez Corners",
+        "city": "Cooperland",
+        "state": "Virginia",
+        "zip": "45761"
+    },
+    "contact": {
+        "phone": "+1-439-592-3776x410",
+        "servicePhone": "800435631"
+    },
+    "birthday": "1979-04-04",
+    "ip": "62.176.158.98",
+    "foo": "bar",
+    "profile": {
+        "about": "Young sign store hard cold her wide. Where figure figure respond teach.",
+        "bio": "Executive product group media week. Share hotel per.\nWestern land those exist dream night. Baby result social add night. Instead care know growth."
+    },
+    "currency": [
+        "CDF",
+        "Congolese franc"
+    ]
+}
