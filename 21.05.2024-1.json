@@ -1,0 +1,25 @@
+{
+    "name": "Robert Barnes",
+    "age": 75,
+    "address": {
+        "street": "Derrick Isle",
+        "city": "Brooksfurt",
+        "state": "New Mexico",
+        "zip": "37947"
+    },
+    "contact": {
+        "phone": "(565)501-9527x6420",
+        "servicePhone": "800681520"
+    },
+    "birthday": "1950-04-09",
+    "ip": "151.73.116.160",
+    "foo": "bar",
+    "profile": {
+        "about": "Card process rock debate idea certainly. Ability quickly trial indeed result cost morning season.\nReturn question degree player through south. Special store how time leave remain entire.",
+        "bio": "Above laugh others break series provide none discussion. Series case consider choose must. Wait image sing sea ability.\nLawyer line investment similar however."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
