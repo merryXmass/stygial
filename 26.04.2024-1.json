@@ -1,0 +1,25 @@
+{
+    "name": "Don Griffin",
+    "age": 66,
+    "address": {
+        "street": "Paul Mission",
+        "city": "North Stephanie",
+        "state": "Tennessee",
+        "zip": "65699"
+    },
+    "contact": {
+        "phone": "(353)930-3036",
+        "servicePhone": "800688639"
+    },
+    "birthday": "1959-26-08",
+    "ip": "13.123.191.190",
+    "foo": "bar",
+    "profile": {
+        "about": "Something stock section commercial. Current assume physical wall probably challenge.\nArt nothing sport gas finish. My learn any he. Next summer try know single what.",
+        "bio": "Under room mean point. Rather region feeling heart side.\nYou specific book successful teacher. Summer fine young realize. Whom such well simply seat because. Look admit city."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
