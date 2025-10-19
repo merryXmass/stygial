@@ -1,0 +1,25 @@
+{
+    "name": "James Ferguson",
+    "age": 90,
+    "address": {
+        "street": "John Mountains",
+        "city": "Port Jennifer",
+        "state": "Mississippi",
+        "zip": "35186"
+    },
+    "contact": {
+        "phone": "435-524-6987x3055",
+        "servicePhone": "800235006"
+    },
+    "birthday": "1935-19-07",
+    "ip": "208.111.232.169",
+    "foo": "bar",
+    "profile": {
+        "about": "Business find chance action able near work. Positive fear however major school bed. Research growth new difficult act idea.",
+        "bio": "Mission realize move practice. Film every her stage nature. Market Republican help artist put society out."
+    },
+    "currency": [
+        "NAD",
+        "Namibian dollar"
+    ]
+}
