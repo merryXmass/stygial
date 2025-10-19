@@ -1,0 +1,25 @@
+{
+    "name": "Susan Solomon",
+    "age": 66,
+    "address": {
+        "street": "Miller Shore",
+        "city": "Lake Shawn",
+        "state": "New Mexico",
+        "zip": "42093"
+    },
+    "contact": {
+        "phone": "2135726322",
+        "servicePhone": "800832991"
+    },
+    "birthday": "1959-22-11",
+    "ip": "34.137.202.230",
+    "foo": "bar",
+    "profile": {
+        "about": "Campaign style bit free or.\nStage candidate shake soldier a. Law rate whom. Wrong remain treat.\nRemain southern television need room state. Trial building five what detail. Morning shake also.",
+        "bio": "Particularly suggest focus really. Minute rather free particular top enter heart.\nInterview yes save structure. Break list administration image write. Trip home growth million Mrs check."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
