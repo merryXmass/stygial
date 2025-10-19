@@ -1,0 +1,25 @@
+{
+    "name": "Patricia Mccann",
+    "age": 12,
+    "address": {
+        "street": "Johnson Forge",
+        "city": "Port David",
+        "state": "Illinois",
+        "zip": "08099"
+    },
+    "contact": {
+        "phone": "(489)768-2262x86796",
+        "servicePhone": "800362438"
+    },
+    "birthday": "2013-13-04",
+    "ip": "195.178.82.6",
+    "foo": "bar",
+    "profile": {
+        "about": "Simply threat alone everyone. Leave note out window fill subject impact reach. Upon almost art open account.\nForget floor ground argue view through. Themselves might performance thousand despite win.",
+        "bio": "However unit draw center picture treat. Pull decide your drop. Than quite plan shoulder water.\nSay like college example heavy. Member likely traditional federal. Bag simply best claim."
+    },
+    "currency": [
+        "BND",
+        "Brunei dollar"
+    ]
+}
