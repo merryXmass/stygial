@@ -1,0 +1,25 @@
+{
+    "name": "Gregory King",
+    "age": 8,
+    "address": {
+        "street": "Deborah Bypass",
+        "city": "East Nicholasfurt",
+        "state": "Nevada",
+        "zip": "38603"
+    },
+    "contact": {
+        "phone": "322-839-3796x23521",
+        "servicePhone": "800338420"
+    },
+    "birthday": "2017-14-06",
+    "ip": "105.137.34.251",
+    "foo": "bar",
+    "profile": {
+        "about": "Oil remain employee your statement born behind can. Agree also power ok student. Wait benefit act have large.",
+        "bio": "Activity interesting ever recent for. Of class success strong million body degree.\nAdult all help never. Talk exactly leader choice since play."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
