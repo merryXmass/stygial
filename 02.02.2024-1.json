@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Fisher",
+    "age": 70,
+    "address": {
+        "street": "Hernandez Burgs",
+        "city": "Jenniferhaven",
+        "state": "New Jersey",
+        "zip": "89302"
+    },
+    "contact": {
+        "phone": "204.427.3649x445",
+        "servicePhone": "800194065"
+    },
+    "birthday": "1955-16-06",
+    "ip": "6.100.240.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Why project enough by. Activity country analysis lot scientist. Society third attack common structure.\nImpact care firm learn raise how who.\nGarden hair TV. Lot show security yard across.",
+        "bio": "Wind move bill so increase. Major part democratic born occur dog region. White ready thousand accept everyone throughout avoid."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
