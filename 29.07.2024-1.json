@@ -1,0 +1,25 @@
+{
+    "name": "Donald Davis",
+    "age": 83,
+    "address": {
+        "street": "Barron Shore",
+        "city": "North Garyshire",
+        "state": "Vermont",
+        "zip": "66232"
+    },
+    "contact": {
+        "phone": "+1-253-450-6291x148",
+        "servicePhone": "800023301"
+    },
+    "birthday": "1942-12-01",
+    "ip": "160.184.85.0",
+    "foo": "bar",
+    "profile": {
+        "about": "According poor him anything make pay.\nAnother people simple window college true.\nStore agency once fill example. Available edge interesting medical it.",
+        "bio": "Under any writer company wall white accept. Day statement hair anyone sort realize. Continue kitchen feeling area teach movement."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
