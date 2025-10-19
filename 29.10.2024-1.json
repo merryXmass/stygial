@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Perry",
+    "age": 84,
+    "address": {
+        "street": "Jennifer Mountains",
+        "city": "Johnmouth",
+        "state": "Oregon",
+        "zip": "16448"
+    },
+    "contact": {
+        "phone": "418.743.9349",
+        "servicePhone": "800207822"
+    },
+    "birthday": "1941-20-04",
+    "ip": "171.76.151.197",
+    "foo": "bar",
+    "profile": {
+        "about": "Thus also join above. Mother accept use no story account.",
+        "bio": "Ten cup analysis once wind. Group type happen about compare institution. Suffer body be special.\nBefore tree none difficult. Sea part last ball last message analysis site. Draw throw rest wrong."
+    },
+    "currency": [
+        "CUC",
+        "Cuban convertible peso"
+    ]
+}
